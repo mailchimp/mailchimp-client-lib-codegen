@@ -10,7 +10,6 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@postlight/mailchimp_sdk_playground": "file:../../../swagger-out/marketing-node",
     "@postlight/transactional_sdk_playground": "file:../../../swagger-out/transactional-javascript"
   },
   "devDependencies": {

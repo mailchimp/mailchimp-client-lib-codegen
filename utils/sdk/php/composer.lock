@@ -4,7 +4,7 @@
     "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
     "This file is @generated automatically"
   ],
-  "content-hash": "09479167a0020ee2828a87dee6d90761",
+  "content-hash": "1715af3604396983cd310dec3167a84d",
   "packages": [
     {
       "name": "guzzlehttp/guzzle",
@@ -228,47 +228,6 @@
       "description": "Option Type for PHP",
       "keywords": ["language", "option", "php", "type"],
       "time": "2020-03-21T18:07:53+00:00"
-    },
-    {
-      "name": "postlight/mailchimp-marketing",
-      "version": "dev-cache",
-      "dist": {
-        "type": "path",
-        "url": "../../../swagger-out/mailchimp-marketing-php/MailchimpMarketing",
-        "reference": "93fcac8b2ce7219ddaaf98e79e9c08de0af10d0a"
-      },
-      "require": {
-        "ext-curl": "*",
-        "ext-json": "*",
-        "ext-mbstring": "*",
-        "guzzlehttp/guzzle": "^6.2",
-        "php": ">=5.5"
-      },
-      "require-dev": {
-        "friendsofphp/php-cs-fixer": "~2.12",
-        "phpunit/phpunit": "^4.8",
-        "squizlabs/php_codesniffer": "~2.6"
-      },
-      "type": "library",
-      "autoload": {
-        "psr-4": {
-          "MailchimpMarketing\\": "lib/"
-        }
-      },
-      "autoload-dev": {
-        "psr-4": {
-          "MailchimpMarketing\\": "test/"
-        }
-      },
-      "license": ["proprietary"],
-      "authors": [
-        {
-          "name": "Swagger and contributors",
-          "homepage": "https://github.com/swagger-api/swagger-codegen"
-        }
-      ],
-      "homepage": "http://swagger.io",
-      "keywords": ["api", "php", "sdk", "swagger"]
     },
     {
       "name": "postlight/mailchimp-transactional",
@@ -527,7 +486,6 @@
   "aliases": [],
   "minimum-stability": "stable",
   "stability-flags": {
-    "postlight/mailchimp-marketing": 20,
     "postlight/mailchimp-transactional": 20
   },
   "prefer-stable": false,
