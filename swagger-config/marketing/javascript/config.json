@@ -1,8 +1,0 @@
-{
-  "projectName": "@mailchimp/mailchimp_marketing",
-  "projectDescription": "The official Node client library for the Mailchimp Marketing API",
-  "projectLicenseName": "Apache-2.0",
-  "moduleName": "MailchimpMarketing",
-  "usePromises": true,
-  "licenseName": "Apache 2.0"
-}
